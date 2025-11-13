@@ -1,0 +1,182 @@
+Generate Sitemap.xml File
+2. Generate Robot.txt File
+3. add contact number at footer
+
+
+
+FAQ each page Wise---
+
+
+
+
+
+🌐 Homepage (https://t-imoexo.com/)
+
+Primary Focus: Import-Export Company in India | Trade Solutions | Pune-based
+
+1️⃣ What is T-ImoExo and what services do you provide?
+T-ImoExo is an India-based Import-Export and Trade Solutions company headquartered in Pune. We help businesses with global sourcing, export documentation, logistics, compliance, and market expansion through trusted international networks.
+
+2️⃣ Which countries does T-ImoExo operate with?
+We operate across major trade corridors — India, the Middle East, Europe, and Southeast Asia — ensuring smooth exports from ports like Nhava Sheva, Mumbai, and Chennai.
+
+3️⃣ Why choose a Pune-based import-export partner like T-ImoExo?
+Choosing a local Pune-based partner helps with faster communication, document handling, and customs coordination at major ports while giving you reliable on-ground support in India.
+
+4️⃣ What products can T-ImoExo help export or import?
+We specialize in agri products (onions, grains, spices), industrial materials, and FMCG goods — handling sourcing, packaging, and global shipping documentation.
+
+5️⃣ How can I start an export business with T-ImoExo?
+You can begin by filling our online enquiry form or WhatsApp us. Our trade consultants guide you through documentation, product selection, port handling, and compliance within 3 business days.
+
+
+
+⚙️ Services Page (https://t-imoexo.com/services)
+
+Primary Focus: Import-Export Services | Logistics | Sourcing | Trade Compliance
+
+1️⃣ What import-export services does T-ImoExo provide?
+We provide end-to-end import-export support — sourcing, customs clearance, logistics, documentation, packaging, insurance, and compliance with Indian export laws.
+
+2️⃣ Do you handle both air and sea shipments?
+Yes. We manage both air freight for faster deliveries and sea freight for bulk export shipments from ports like Nhava Sheva and Mundra.
+
+3️⃣ Can T-ImoExo manage customs clearance in India?
+Absolutely. Our team works with licensed customs brokers to ensure smooth clearance of goods with proper HS codes, commercial invoices, and packing lists.
+
+4️⃣ Do you provide packaging and labeling as per international standards?
+Yes. We follow international packaging standards (ISPM-15, barcodes, and export labels) to ensure goods meet destination-country requirements.
+
+5️⃣ How does T-ImoExo ensure trade compliance?
+We verify all export documents — IEC, FSSAI, Phyto certificates, COO — and ensure your shipment aligns with DGFT and customs regulations in India.
+
+
+
+💡 Solutions Page (https://t-imoexo.com/solutions)
+
+Primary Focus: Tailored Trade Solutions | Market Research | Business Expansion
+
+1️⃣ What type of trade solutions does T-ImoExo offer?
+We offer business-specific trade solutions — from sourcing and supplier verification to logistics optimization, cost analysis, and compliance automation.
+
+2️⃣ Do you assist startups entering export markets?
+Yes. We provide step-by-step guidance for startups — IEC registration, product feasibility, export market targeting, and connecting with verified overseas buyers.
+
+3️⃣ How do your logistics solutions improve export efficiency?
+Our team uses port-level coordination, container tracking, and partner freight forwarders in Mumbai and Pune to reduce delays and cost overruns.
+
+4️⃣ Can I get country-specific export insights from T-ImoExo?
+Yes. We deliver data-driven market insights and trade reports tailored for destinations such as UAE, UK, and Singapore.
+
+5️⃣ Do you offer digital trade documentation solutions?
+We help you digitize invoices, packing lists, BL/AWB, and export documents with secure cloud storage to simplify trade audits and compliance.
+
+
+
+🏢 About Page (https://t-imoexo.com/about)
+
+Primary Focus: Company Overview | Founder | Mission | Trust
+
+1️⃣ Who is the founder of T-ImoExo?
+T-ImoExo was founded by Mr. Yash Bhalekar, an entrepreneur from Pune, India, with expertise in international trade, export management, and logistics.
+
+2️⃣ What is the mission of T-ImoExo?
+Our mission is to simplify global trade for Indian exporters by offering reliable sourcing, logistics, and compliance services that build long-term partnerships.
+
+3️⃣ Where is T-ImoExo located?
+We are headquartered in Pune, Maharashtra, India, and operate through partner offices near major ports like Nhava Sheva and Mumbai for on-ground logistics support.
+
+4️⃣ What industries does T-ImoExo serve?
+We work with agriculture, FMCG, industrial goods, and small-scale manufacturers looking to export their products worldwide.
+
+5️⃣ Why is T-ImoExo considered a reliable export company in India?
+Because we combine transparency, timely delivery, and compliance-first operations backed by verified supplier networks and a professional documentation team.
+
+
+
+📞 Contact Page (https://t-imoexo.com/contact)
+
+Primary Focus: Communication | Support | GEO keywords | WhatsApp CTA
+
+1️⃣ How can I contact T-ImoExo for business enquiries?
+You can reach us via the contact form, call +91 82374 39036, or WhatsApp directly from the website for faster response.
+
+2️⃣ Where is your office located in India?
+Our main office is in Pune, Maharashtra, serving clients across India and international trade partners.
+
+3️⃣ What are your working hours for export consultation?
+We are available Monday to Saturday, 9 AM – 6 PM IST for consultation and shipment support.
+
+4️⃣ How soon does T-ImoExo respond to export queries?
+We usually reply within 24 hours on working days and provide detailed documentation or quotation within 2–3 business days.
+
+5️⃣ Can I schedule a virtual consultation with T-ImoExo?
+Yes. We offer free 15-minute consultations via Google Meet or WhatsApp Video for businesses across India and abroad.
+
+client
+
+ 
+
+Meta Files page wise
+
+
+
+
+
+🌐 1. Homepage – https://t-imoexo.com/
+
+
+
+  <title>T-ImoExo | Import Export Company in Pune, India</title>
+<meta name="description" content="T-ImoExo is a trusted Import-Export and Trade Solutions company in Pune, India, offering sourcing, logistics, documentation, and global business support.">
+<meta name="keywords" content="Import Export Company Pune, Export Services India, Global Trade Solutions, Export from India, International Logistics, Sourcing Company Pune">
+<link rel="canonical" href="https://t-imoexo.com/" />
+
+
+
+⚙️ 2. Services Page – https://t-imoexo.com/services
+
+
+
+  <title>Import-Export Services | Logistics & Customs Support Pune</title>
+<meta name="description" content="Explore T-ImoExo’s Import-Export services: sourcing, logistics, customs clearance, packaging, and documentation for Indian exporters from Pune.">
+<meta name="keywords" content="Import Export Services India, Customs Clearance Pune, Export Logistics, Trade Compliance, Export Documentation, Sourcing Services">
+<link rel="canonical" href="https://t-imoexo.com/services" />
+
+
+
+💡 3. Solutions Page – https://t-imoexo.com/solutions
+
+
+
+  <title>Trade Solutions & Export Strategy | T-ImoExo Pune</title>
+<meta name="description" content="Get tailored trade solutions with T-ImoExo Pune — export strategy, supplier verification, logistics planning, and compliance support across India.">
+<meta name="keywords" content="Export Solutions India, Trade Consultancy Pune, Market Research Export, Supplier Verification, Export Planning, Business Expansion India">
+<link rel="canonical" href="https://t-imoexo.com/solutions" />
+
+
+
+🏢 4. About Page – https://t-imoexo.com/about
+
+
+
+  <title>About T-ImoExo | Leading Import-Export Firm in India</title>
+<meta name="description" content="Learn about T-ImoExo — a Pune-based Import-Export firm founded by Yash Bhalekar, empowering Indian businesses with trusted global trade solutions.">
+<meta name="keywords" content="About T-ImoExo, Import Export Company India, Export Partner Pune, Yash Bhalekar, Global Trade Company, Indian Exporter Profile">
+<link rel="canonical" href="https://t-imoexo.com/about" />
+
+
+
+📞 5. Contact Page – https://t-imoexo.com/contact
+
+
+
+  <title>Contact T-ImoExo | Import Export Support in Pune India</title>
+<meta name="description" content="Reach T-ImoExo for Import-Export services in Pune, India. Call +91 8237439036 or WhatsApp us for trade consultancy, documentation, and logistics support.">
+<meta name="keywords" content="Contact Import Export Company, Pune Export Partner, Export Help India, Trade Consultant Pune, Logistics Enquiry">
+<link rel="canonical" href="https://t-imoexo.com/contact" />
+
+Add these tags into each page’s <head> section
+
+
+ generate prompt for this i want to send it on replit

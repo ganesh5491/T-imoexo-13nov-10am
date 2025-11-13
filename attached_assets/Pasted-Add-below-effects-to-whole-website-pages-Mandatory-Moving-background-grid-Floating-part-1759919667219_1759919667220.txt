@@ -1,0 +1,106 @@
+Add below effects to whole website  pages (Mandatory)
+		○ Moving background grid
+		○ Floating particles
+		○ Rotating geometric shapes
+		○ Text entrance animations
+		○ Directional arrow movements
+		○ Glitch text effects
+		○ Logo animations
+		○ Parallax effects on mouse movement to all the pages 
+
+	1. Home page ->
+             heading -> Your Trusted Partner in Global Trade & Supply Chain Solutions
+                  Subheading ->Connecting businesses across borders with intelligent sourcing, seamless logistics, and transparent trade management — from Pune to the world.         
+	             Supporting Visuals->Global trade map, shipping containers, supplier handshake, logistics flow animation.
+	   Why Choose Imoexo International
+			Full-Cycle Trade Services
+			From identifying suppliers to managing customs clearance and delivery, we handle every stage of your global trade process with precision.
+			Data-Driven Decision Making
+			We leverage advanced analytics, real-time data, and market intelligence to minimize cost, optimize supply chains, and improve decision accuracy.
+			Global Network Reach
+			Our trusted network of verified suppliers, freight partners, and distribution agents spans across Asia, Europe, Africa, and the Americas — giving you access to world-class sourcing.
+			Transparency & Reliability
+			We believe in ethical business, clear communication, and dependable partnerships that deliver measurable results.
+			
+	 
+	Our Core Services
+			1. Sourcing & Procurement
+			We help you discover high-quality suppliers, negotiate favorable terms, and ensure production meets global standards.
+			✔ Supplier verification and background checks
+			✔ Quality inspection and sampling
+			✔ Order management and documentation
+			2. Logistics & Shipping
+			Comprehensive freight management by air, sea, or land — ensuring your cargo reaches safely, on time, and cost-effectively.
+			✔ Freight forwarding
+			✔ Warehousing and distribution
+			✔ End-to-end shipment tracking
+			3. Customs & Compliance
+			Expert guidance on all import/export formalities to help you navigate complex international regulations.
+			✔ Import/export licensing (IEC)
+			✔ Tariff & duty assessment
+			✔ Customs clearance and regulatory documentation
+			4. Consultation & Trade Strategy
+			Empowering your business with insights, strategy, and technology for global market entry and expansion.
+			✔ Market research and feasibility
+			✔ Risk management and financial planning
+			✔ Supply chain design and optimization
+	
+	Featured Products / Categories
+		Explore our globally sourced, quality-certified product lines:
+			§ Industrial Components
+			§ Electronics & Electrical Goods
+			§ Consumer Products
+			§ Food & Agro Commodities
+			§ Machinery & Spare Parts
+		➡️ [View Complete Product Catalog]
+	
+	
+	2. About
+		YASH BHALEKAR 
+		Founder 
+		+91 8237439036
+		 yash@t-imoexo.com
+		
+		Rohan Bhosale 
+		Director 
+		+91 8530171515 
+		rohan@t-imoexo.com
+		
+	
+	 Office: Gat No. 171, Talawade, Tal Haveli, PCMC, Pune 411062.
+	
+	3. 🛒 Products / Catalog
+			Explore Our Offerings
+			“High-quality, competitively priced, and globally compliant — that’s the T- Imoexo promise.”
+			Product Categories:
+				• Electronics & Electrical Equipment
+				• Machinery, Tools & Spare Parts
+				• Consumer Products & Household Items
+				• Food, Agro & Commodities
+				• Industrial Raw Materials
+			Why Buy from Us:
+			✔ Verified international suppliers
+			✔ Strict quality control & packaging
+			✔ Competitive pricing and terms
+			✔ Delivery & customs support
+			➡️ Browse Product Catalog 
+			
+	4. Services
+		Make some unique way of 3d models.. its not looking nice 
+Use diff 3d model releted to that info
+	5. Solutions
+  add products from pdf that I gave ..
+  
+when I click on products then it should view full card and in details .. Give some info about that product or buy now or add to cart button should be there and when user click on add to cart then item should be saved in cart . Give cart icon on navbar .. And user able add or remove cart items .. 
+and as of now keep buy now button as it is.. 
+
+when user click on  View All Products then user able to see all the products 
+Footer   
+
+Legal
+Privacy Policy 
+Terms of Service 
+Cookie Policy
+move this section right side of resources
+
+when I scroll down any page after that I open new page from clicking from navbar then that page show automatically footer instead of showing from top side ..
